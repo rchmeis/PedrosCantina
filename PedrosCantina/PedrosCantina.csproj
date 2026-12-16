@@ -4,11 +4,15 @@
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <UserSecretsId>111f0f83-0963-411b-9131-b01f59321f6f</UserSecretsId>
+	  <AspNetCoreHostingModel>OutOfProcess</AspNetCoreHostingModel>
   </PropertyGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\PedrosCantinaLibrary\PedrosCantinaLibrary.csproj" />
   </ItemGroup>
+
+	<ItemGroup>
+		<None Include="../.env" Link=".env" CopyToPublishDirectory="PreserveNewest" />
+	</ItemGroup>
 
 </Project>

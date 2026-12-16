@@ -31,11 +31,11 @@ namespace PedrosCantina
                  options.SlidingExpiration = true; //forlænger levetiden af cookie når der er aktivitet på siden
                  options.AccessDeniedPath = "/Schedule/Monthly"; //where the user gets redirect if access is denied
 
-                 options.Events.OnRedirectToAccessDenied = context =>  //event der udløses af accessdenied
-                 {
-                     context.Response.Redirect("/Schedule/Monthly?accessDenied=true");
-                     return Task.CompletedTask;
-                 };
+                 //options.Events.OnRedirectToAccessDenied = context =>  //event der udløses af accessdenied
+                 //{
+                 //    context.Response.Redirect("/Schedule/Monthly?accessDenied=true");
+                 //    return Task.CompletedTask;
+                 //};
              });
 
 
